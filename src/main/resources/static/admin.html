@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Admin Hub | NovaStore</title>
+    <link rel="stylesheet" href="css/base.css">
+    <link rel="stylesheet" href="css/theme.css">
+    <link rel="stylesheet" href="css/components.css">
+    <link rel="stylesheet" href="css/layout.css">
+</head>
+<body class="dark-theme">
+<nav class="nav-bar glass">
+    <div class="logo">Admin<span class="text-gradient">Hub</span></div>
+    <div class="nav-links">
+        <a href="index.html">Storefront</a>
+        <button onclick="logout()" class="btn-outline">Logout</button>
+    </div>
+</nav>
+
+<div class="container" style="padding-top: 60px;">
+    <div style="display: grid; grid-template-columns: 1fr 1fr; gap: 2rem;">
+        <!-- Add Product Section -->
+        <section class="glass" style="padding: 2rem;">
+            <h3>Add New Product</h3><br>
+            <input type="text" id="admin-p-name" placeholder="Product Name" class="glass" style="width:100%; padding:10px; margin-bottom:10px; color:white;">
+            <input type="number" id="admin-p-price" placeholder="Price" class="glass" style="width:100%; padding:10px; margin-bottom:10px; color:white;">
+            <input type="number" id="admin-p-stock" placeholder="Quantity" class="glass" style="width:100%; padding:10px; margin-bottom:10px; color:white;">
+            <textarea id="admin-p-desc" placeholder="Description" class="glass" style="width:100%; padding:10px; margin-bottom:10px; color:white;"></textarea>
+            <input type="text" id="admin-p-img" placeholder="Image URL" class="glass" style="width:100%; padding:10px; margin-bottom:10px; color:white;">
+            <button onclick="saveProduct()" class="btn-primary" style="width: 100%;">Add to Catalog</button>
+        </section>
+
+        <!-- Inventory Section -->
+        <section class="glass" style="padding: 2rem;">
+            <h3>Current Inventory</h3><br>
+            <div id="admin-inventory-list">
+                <!-- Injected by admin.js -->
+            </div>
+        </section>
+    </div>
+
+    <section class="glass" style="margin-top: 2rem; padding: 2rem;">
+        <h3>Global Order History</h3><br>
+        <div id="admin-orders-list">
+            <!-- Injected by admin.js -->
+        </div>
+    </section>
+</div>
+
+<script src="js/auth.js"></script>
+<script src="js/admin.js"></script>
+<script src="js/theme.js"></script>
+</body>
+</html>

@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Your Cart | NovaStore</title>
+    <link rel="stylesheet" href="css/base.css">
+    <link rel="stylesheet" href="css/theme.css">
+    <link rel="stylesheet" href="css/components.css">
+    <link rel="stylesheet" href="css/layout.css">
+</head>
+<body class="dark-theme">
+<nav class="nav-bar glass">
+    <div class="logo">Nova<span class="text-gradient">Store</span></div>
+    <div class="nav-links">
+        <a href="index.html">Home</a>
+        <a href="cart.html" class="active">Cart</a>
+        <button id="theme-toggle" class="btn-icon">🌓</button>
+    </div>
+</nav>
+
+<div class="container section">
+    <h2 class="section-title reveal">Your Cart</h2>
+    <div style="display: grid; grid-template-columns: 2fr 1fr; gap: 2rem;">
+        <div id="cart-items">
+            <!-- Injected by cart.js -->
+        </div>
+
+        <aside class="glass" style="padding: 2rem; height: fit-content;">
+            <h3>Order Summary</h3><br>
+            <div style="display: flex; justify-content: space-between; margin-bottom: 1rem;">
+                <span>Subtotal</span>
+                <span id="subtotal">$0.00</span>
+            </div>
+            <div style="display: flex; justify-content: space-between; margin-bottom: 1rem;">
+                <span>Shipping</span>
+                <span style="color: var(--accent);">FREE</span>
+            </div>
+            <hr style="border: 0.5px solid var(--glass-border); margin: 1.5rem 0;">
+            <div style="display: flex; justify-content: space-between; font-size: 1.5rem; font-weight: 800;">
+                <span>Total</span>
+                <span id="total-price">$0.00</span>
+            </div><br>
+            <button onclick="handleCheckout()" class="btn-primary" style="width: 100%;">Checkout Now</button>
+        </aside>
+        <section class="section reveal" style="margin-top: 4rem;">
+            <h3>Order History</h3>
+            <div id="user-orders" style="margin-top: 1.5rem;">
+                <!-- Orders injected here -->
+            </div>
+        </section>
+    </div>
+</div>
+
+<script src="js/auth.js"></script>
+<script src="js/cart.js"></script>
+<script src="js/theme.js"></script>
+</body>
+</html>

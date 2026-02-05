@@ -1,0 +1,24 @@
+.glass-footer {
+    margin-top: 100px;
+    padding: 5rem 0 2rem 0;
+    border-top: 1px solid var(--glass-border);
+}
+
+.footer-content {
+    display: flex;
+    justify-content: space-between;
+    margin-bottom: 4rem;
+}
+
+.footer-brand h3 { font-size: 1.8rem; margin-bottom: 0.8rem; }
+.footer-links { display: flex; gap: 3rem; }
+.footer-links a { color: var(--text-muted); font-size: 0.95rem; }
+.footer-links a:hover { color: var(--primary); }
+
+.copyright {
+    text-align: center;
+    font-size: 0.85rem;
+    color: var(--text-muted);
+    border-top: 1px solid var(--glass-border);
+    padding-top: 2rem;
+}

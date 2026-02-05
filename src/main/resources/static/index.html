@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>NovaStore | Shop the Future</title>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="css/base.css">
+    <link rel="stylesheet" href="css/theme.css">
+    <link rel="stylesheet" href="css/animations.css">
+    <link rel="stylesheet" href="css/components.css">
+    <link rel="stylesheet" href="css/layout.css">
+    <link rel="stylesheet" href="css/footer.css">
+</head>
+<body class="dark-theme">
+<nav class="nav-bar glass fade-in">
+    <div class="logo">Nova<span class="text-gradient">Store</span></div>
+    <div class="nav-links" id="nav-links">
+        <a href="index.html" class="active">Home</a>
+        <a href="#products">Store</a>
+        <a href="cart.html">Cart</a>
+        <button id="theme-toggle" class="btn-icon">🌓</button>
+        <a href="login.html" class="btn-primary" id="auth-nav-btn">Login</a>
+    </div>
+</nav>
+
+<header class="hero section reveal">
+    <!-- The Visual Background Layer -->
+    <div class="hero-visual">
+        <div class="blob-wrapper">
+            <div class="blob main-blob"></div>
+            <div class="blob secondary-blob"></div>
+            <div class="blob accent-blob"></div>
+        </div>
+        <!-- Grain effect for that premium "frosted glass" look -->
+        <div class="grain-overlay"></div>
+    </div>
+
+    <!-- The Content Layer -->
+    <div class="container hero-content">
+        <div class="hero-badge fade-in">✨ Next-Gen Tech Hub</div>
+        <h1 class="fade-in">Shop the <span class="text-gradient">Future</span> of Digital Gear.</h1>
+        <p class="fade-in">Experience the ultimate curated collection of gadgets designed for the modern lifestyle. NovaStore brings you lightning-fast gear with a futuristic vibe.</p>
+
+        <div class="hero-btns fade-in">
+            <a href="#products" class="btn-primary">Explore Store</a>
+            <a href="register.html" class="btn-outline">Join the Hub</a>
+        </div>
+
+        <!-- Social Proof Stats -->
+        <div class="hero-stats fade-in">
+            <div class="stat"><strong>10k+</strong><span>Users</span></div>
+            <div class="stat"><strong>24h</strong><span>Delivery</span></div>
+            <div class="stat"><strong>4.9</strong><span>Rating</span></div>
+        </div>
+    </div>
+</header>
+
+<main class="container" id="products">
+    <h2 class="section-title reveal">Trending Now</h2>
+<!--<div class="container" style="margin-top: 120px; margin-bottom: -60px;">
+        <input type="text" id="search-bar" class="glass" placeholder="Search gear (e.g. 'headphones')..."
+               style="width: 100%; padding: 15px 25px; color: var(&#45;&#45;text); outline: none;">
+    </div>-->
+    <div id="product-grid" class="grid">
+        <!-- Dynamically injected by products.js -->
+    </div>
+</main>
+
+<footer class="glass-footer">
+    <div class="container footer-content">
+        <div class="footer-brand">
+            <h3>Nova<span class="text-gradient">Store</span></h3>
+            <p>Curating tomorrow's tech, today.</p>
+        </div>
+        <div class="footer-links">
+            <a href="admin.html">Admin Portal</a>
+            <a href="#">Privacy Policy</a>
+            <a href="#">Terms of Service</a>
+            <a href="#">Support</a>
+        </div>
+    </div>
+    <div class="footer-bottom">
+        <p class="copyright">&copy; 2026 NovaStore. Engineered for the future.</p>
+    </div>
+</footer>
+
+
+<script src="js/auth.js"></script>
+<script src="js/theme.js"></script>
+<script src="js/products.js"></script>
+<script src="js/ui.js"></script>
+</body>
+</html>

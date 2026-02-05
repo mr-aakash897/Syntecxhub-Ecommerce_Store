@@ -1,0 +1,125 @@
+/* base.css - Perfect Modern Reset & Design Tokens */
+@layer reset, base, utilities;
+
+:root {
+  /* Clean Modern Palette */
+  --primary: 200 100% 50%;    /* Bright Blue */
+  --secondary: 280 70% 55%;   /* Purple Accent */
+  --success: 160 70% 45%;     /* Green */
+  --warning: 40 90% 55%;      /* Orange */
+
+  /* Neutral System */
+  --bg-0: 0 0% 100%;          /* White */
+  --bg-1: 0 0% 98%;           /* Off-white */
+  --bg-2: 0 0% 95%;           /* Light gray */
+  --text-1: 240 10% 10%;      /* Dark */
+  --text-2: 240 10% 40%;      /* Medium */
+  --text-3: 240 10% 60%;      /* Light */
+  --border: 240 5% 85%;
+
+  /* Typography */
+  --font-main: 'Inter', system-ui, sans-serif;
+  --fs-xs: clamp(0.875rem, 1.5vw, 1rem);
+  --fs-sm: clamp(1rem, 2vw, 1.125rem);
+  --fs-base: clamp(1.125rem, 2.5vw, 1.25rem);
+  --fs-lg: clamp(1.5rem, 3vw, 1.875rem);
+  --fs-xl: clamp(2rem, 4vw, 3rem);
+  --fs-2xl: clamp(3rem, 6vw, 4rem);
+
+  /* Spacing */
+  --space-xs: 0.5rem;
+  --space-sm: 1rem;
+  --space-md: 1.5rem;
+  --space-lg: 2.5rem;
+  --space-xl: 4rem;
+
+  /* Border Radius */
+  --radius-sm: 12px;
+  --radius-md: 16px;
+  --radius-lg: 24px;
+
+  /* Shadows */
+  --shadow-sm: 0 1px 3px hsl(0 0% 0% / 0.1);
+  --shadow-md: 0 4px 12px hsl(0 0% 0% / 0.1);
+  --shadow-lg: 0 8px 24px hsl(0 0% 0% / 0.12);
+
+  /* Blur */
+  --blur-sm: 12px;
+  --blur-md: 20px;
+
+  /* Transitions */
+  --transition-fast: all 0.2s ease;
+  --transition-normal: all 0.3s ease;
+}
+
+@layer reset {
+  *, *::before, *::after { box-sizing: border-box; }
+  * { margin: 0; padding: 0; }
+
+  html {
+    line-height: 1.15;
+    scroll-behavior: smooth;
+  }
+
+  body { min-height: 100vh; }
+
+  img, picture, video, canvas, svg {
+    display: block; max-width: 100%; height: auto;
+  }
+
+  input, button, textarea, select { font: inherit; }
+
+  *:focus-visible {
+    outline: 2px solid hsl(var(--primary));
+    outline-offset: 2px;
+  }
+}
+
+@layer base {
+  body {
+    font-family: var(--font-main);
+    font-size: var(--fs-base);
+    line-height: 1.6;
+    color: hsl(var(--text-1));
+    background: hsl(var(--bg-0));
+    -webkit-font-smoothing: antialiased;
+  }
+
+  /* Clean Scrollbars */
+  ::-webkit-scrollbar { width: 8px; }
+  ::-webkit-scrollbar-track { background: hsl(var(--bg-2)); }
+  ::-webkit-scrollbar-thumb {
+    background: hsl(var(--primary));
+    border-radius: 4px;
+  }
+
+  * { scrollbar-width: thin; }
+
+  ::selection {
+    background: hsl(var(--primary));
+    color: hsl(var(--bg-0));
+  }
+}
+
+@layer utilities {
+  .text-gradient {
+    background: linear-gradient(135deg, hsl(var(--primary)), hsl(var(--secondary)));
+    -webkit-background-clip: text;
+    background-clip: text;
+    -webkit-text-fill-color: transparent;
+  }
+
+  .glass {
+    background: hsl(var(--bg-0) / 0.1);
+    backdrop-filter: blur(var(--blur-md));
+    border: 1px solid hsl(var(--border));
+    border-radius: var(--radius-lg);
+    box-shadow: var(--shadow-lg);
+  }
+
+  .sr-only {
+    position: absolute; width: 1px; height: 1px;
+    padding: 0; margin: -1px; overflow: hidden;
+    clip: rect(0, 0, 0, 0); white-space: nowrap;
+  }
+}

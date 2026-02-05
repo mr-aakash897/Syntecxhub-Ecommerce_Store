@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Login | NovaStore</title>
+    <link rel="stylesheet" href="css/base.css">
+    <link rel="stylesheet" href="css/theme.css">
+    <link rel="stylesheet" href="css/auth.css">
+    <link rel="stylesheet" href="css/components.css">
+    <link rel="stylesheet" href="css/animations.css">
+</head>
+<body class="auth-page dark-theme">
+<div class="auth-container">
+    <div class="glass auth-card fade-in">
+        <div class="auth-header">
+            <h2 class="text-gradient">Welcome Back</h2>
+            <p>Login to access your Store</p>
+        </div>
+
+        <form id="login-form">
+            <div class="input-group">
+                <label>Username</label>
+                <input type="text" id="username" placeholder="Enter username" required>
+            </div>
+
+            <div class="input-group">
+                <label>Password</label>
+                <div class="password-wrapper">
+                    <input type="password" id="password" placeholder="Your password" required>
+                    <button type="button" id="togglePassword" class="toggle-btn">👁️</button>
+                </div>
+            </div>
+
+            <button type="submit" class="btn-primary auth-btn">Enter Store</button>
+        </form>
+
+        <div class="auth-footer">
+            <p>No account? <a href="register.html">Join the Store</a></p>
+            <a href="index.html" class="back-link">← Back to Home</a>
+        </div>
+    </div>
+</div>
+
+<script src="js/auth.js"></script>
+<script src="js/theme.js"></script>
+<script>
+    const toggleBtn = document.getElementById('togglePassword');
+    const passwordInput = document.getElementById('password');
+    toggleBtn.onclick = () => {
+        const isPass = passwordInput.type === 'password';
+        passwordInput.type = isPass ? 'text' : 'password';
+        toggleBtn.innerText = isPass ? '🕶️' : '👁️';
+    };
+</script>
+</body>
+</html>
